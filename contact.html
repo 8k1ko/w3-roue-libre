@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr" data-theme="roue-nuit">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roue Libre | Contact</title>
+    <script type="module" crossorigin src="./assets/main-CkRlvwiR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-c-KwsP3D.css">
+  </head>
+  <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
+    <header class="navbar bg-base-200 px-4 gap-2 sticky top-0 z-50">
+      <a href="./index.html" class="flex items-center gap-2">
+        <svg
+          id="logo-engrenage"
+          class="w-10 h-10 text-primary"
+          viewBox="0 0 100 100"
+        >
+          <circle
+            cx="50"
+            cy="50"
+            r="38"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="14"
+            stroke-dasharray="12 8"
+          />
+          <circle cx="50" cy="50" r="28" fill="currentColor" />
+          <circle
+            cx="50"
+            cy="50"
+            r="10"
+            class="text-accent"
+            fill="currentColor"
+          />
+        </svg>
+        <span class="hidden sm:inline font-serif font-black text-xl"
+          >ROUE <span class="text-primary">LIBRE</span></span
+        >
+      </a>
+
+      <ul class="menu menu-horizontal menu-sm md:menu-md mx-auto">
+        <li><a href="./index.html">Accueil</a></li>
+        <li><a href="./jeu.html">Le jeu</a></li>
+        <li><a href="./contact.html" class="menu-active">Contact</a></li>
+      </ul>
+
+      <button
+        id="bouton-son"
+        class="btn btn-ghost btn-circle text-xl"
+        aria-label="Son"
+      >
+        <span id="icone-son" class="icon-volume-x"></span>
+      </button>
+      <input
+        type="checkbox"
+        value="roue-jour"
+        class="toggle theme-controller"
+        aria-label="Thème clair"
+      />
+    </header>
+
+    <main class="px-4 py-16">
+      <section class="w-full max-w-xl mx-auto">
+        <h1 class="font-serif font-black text-5xl md:text-6xl text-center">
+          Contacte l'équipe
+        </h1>
+        <p class="mt-6 mb-10 text-center opacity-80">
+          Une question sur Roue Libre ou une idée à partager ? Écris-nous et
+          nous te répondrons dès que possible.
+        </p>
+
+        <form id="formulaire-contact" class="flex flex-col gap-4 w-full">
+          <label class="floating-label">
+            <span>Courriel</span>
+            <input
+              type="email"
+              name="courriel"
+              placeholder="Courriel"
+              class="input w-full"
+              required
+            />
+          </label>
+
+          <label class="floating-label">
+            <span>Sujet</span>
+            <input
+              type="text"
+              name="sujet"
+              placeholder="Sujet"
+              class="input w-full"
+              required
+            />
+          </label>
+
+          <label class="floating-label">
+            <span>Message</span>
+            <textarea
+              name="message"
+              placeholder="Message"
+              class="textarea w-full"
+              required
+            ></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <div id="retour-envoi" role="alert"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer footer-center bg-base-200 p-6 text-sm">
+      <aside>
+        <p>
+          Projet étudiant réalisé par Karim Elchoueiri.<br />
+          Techniques d'intégration multimédia, Collège Montmorency.<br />
+          Non affilié aux titulaires des droits.
+        </p>
+        <p class="opacity-70">Roue Libre, un jeu de KIKO&amp;CO</p>
+      </aside>
+    </footer>
+
+    <audio id="musique" src="./assets/musique-DwO0tFYX.wav" loop></audio>
+  </body>
+</html>

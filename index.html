@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="fr" data-theme="roue-nuit">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roue Libre | Accueil</title>
+    <script type="module" crossorigin src="./assets/main-CkRlvwiR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-c-KwsP3D.css">
+  </head>
+
+  <body class="grid grid-rows-[auto_1fr_auto] min-h-screen">
+    <header class="navbar bg-base-200 px-4 gap-2 sticky top-0 z-50">
+      <a href="./index.html" class="flex items-center gap-2">
+        <svg
+          id="logo-engrenage"
+          class="w-10 h-10 text-primary"
+          viewBox="0 0 100 100"
+        >
+          <circle
+            cx="50"
+            cy="50"
+            r="38"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="14"
+            stroke-dasharray="12 8"
+          />
+          <circle cx="50" cy="50" r="28" fill="currentColor" />
+          <circle
+            cx="50"
+            cy="50"
+            r="10"
+            class="text-accent"
+            fill="currentColor"
+          />
+        </svg>
+        <span class="hidden sm:inline font-serif font-black text-xl"
+          >ROUE <span class="text-primary">LIBRE</span></span
+        >
+      </a>
+
+      <ul class="menu menu-horizontal menu-sm md:menu-md mx-auto">
+        <li><a href="./index.html" class="menu-active">Accueil</a></li>
+        <li><a href="./jeu.html">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <button
+        id="bouton-son"
+        class="btn btn-ghost btn-circle text-xl"
+        aria-label="Son"
+      >
+        <span id="icone-son" class="icon-volume-x"></span>
+      </button>
+      <input
+        type="checkbox"
+        value="roue-jour"
+        class="toggle theme-controller"
+        aria-label="Thème clair"
+      />
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero min-h-[85vh]">
+        <div class="hero-content flex-col lg:flex-row-reverse gap-10">
+          <img
+            src="./assets/cover-D88WYMsy.webp"
+            alt="Affiche du jeu Roue Libre"
+            class="w-full max-w-lg rounded-box shadow-2xl"
+          />
+          <div class="text-center lg:text-left">
+            <h1
+              id="titre-hero"
+              class="font-serif font-black text-6xl md:text-7xl"
+            >
+              ROUE <span class="text-primary">LIBRE</span>
+            </h1>
+            <p
+              id="slogan"
+              class="mt-4 min-h-6 tracking-widest uppercase opacity-80"
+            >
+              Répare. Fuis. Avant la fin du temps.
+            </p>
+            <p class="mt-6 max-w-md">
+              Un monde post-apocalyptique. Une voiture en panne. Cinq minutes
+              pour retrouver les pièces manquantes, la réparer et t'enfuir.
+            </p>
+            <a
+              id="bouton-jouer"
+              href="https://8k1ko.itch.io/roue-libre"
+              target="_blank"
+              class="btn btn-primary btn-lg mt-8"
+            >
+              <span class="icon-play"></span> Jouer sur itch.io
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONCEPT EN 3 ÉTAPES -->
+      <section class="bg-base-200 py-20 px-4">
+        <div class="max-w-5xl mx-auto grid gap-6 md:grid-cols-3">
+          <div class="carte card bg-base-100 shadow">
+            <div class="card-body items-center text-center">
+              <span class="text-4xl text-primary"
+                ><span class="icon-map"></span
+              ></span>
+              <h2 class="card-title font-serif text-2xl">Explore</h2>
+              <p>
+                Parcours la ville en ruine à la recherche des pièces marquées
+                d'un cercle rouge.
+              </p>
+            </div>
+          </div>
+          <div class="carte card bg-base-100 shadow">
+            <div class="card-body items-center text-center">
+              <span class="text-4xl text-primary"
+                ><span class="icon-wrench"></span
+              ></span>
+              <h2 class="card-title font-serif text-2xl">Répare</h2>
+              <p>
+                Rapporte chaque pièce et maintiens E pour remettre ta voiture en
+                état.
+              </p>
+            </div>
+          </div>
+          <div class="carte card bg-base-100 shadow">
+            <div class="card-body items-center text-center">
+              <span class="text-4xl text-primary"
+                ><span class="icon-timer"></span
+              ></span>
+              <h2 class="card-title font-serif text-2xl">Fuis</h2>
+              <p>
+                Le compte à rebours ne pardonne pas : 5 minutes par niveau, pas
+                une de plus.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LANCEMENT -->
+      <section id="lancement" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto text-center">
+          <h2 class="font-serif font-black text-4xl md:text-5xl">Lancement</h2>
+
+          <div class="grid gap-6 sm:grid-cols-2 mt-10">
+            <div class="infos card bg-base-200">
+              <div class="card-body items-center">
+                <span class="text-3xl text-secondary"
+                  ><span class="icon-calendar"></span
+                ></span>
+                <h3 class="card-title">Date de sortie</h3>
+                <p>17 décembre 2026</p>
+              </div>
+            </div>
+            <div class="infos card bg-base-200">
+              <div class="card-body items-center">
+                <span class="text-3xl text-secondary"
+                  ><span class="icon-monitor"></span
+                ></span>
+                <h3 class="card-title">Plateforme</h3>
+                <p>Windows</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-10 flex justify-center">
+            <iframe
+              src="https://itch.io/embed/5507944"
+              width="552"
+              height="167"
+              frameborder="0"
+              class="max-w-full"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer footer-center bg-base-200 p-6 text-sm">
+      <aside>
+        <p>
+          Projet étudiant réalisé par Karim Elchoueiri.<br />
+          Techniques d'intégration multimédia, Collège Montmorency.<br />
+          Non affilié aux titulaires des droits.
+        </p>
+        <p class="opacity-70">Roue Libre, un jeu de KIKO&amp;CO</p>
+      </aside>
+    </footer>
+
+    <audio id="musique" src="./assets/musique-DwO0tFYX.wav" loop></audio>
+    <audio id="son-clic" src="./assets/horloge-Bl8RwEdq.wav"></audio>
+  </body>
+</html>
